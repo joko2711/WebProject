@@ -1,0 +1,28 @@
+# Phase 1 — Crawling
+httpx>=0.27.0
+trafilatura>=1.12.0
+
+# Phase 2 — NER
+spacy>=3.7.0
+# python -m spacy download en_core_web_lg
+
+# Phase 3 — Knowledge Graph
+rdflib>=7.0.0
+
+# Phase 4 — Reasoning
+owlready2>=0.46
+
+# Phase 5 — KGE
+torch>=2.2.0
+pykeen>=1.10.0
+scikit-learn>=1.4.0
+matplotlib>=3.8.0
+
+# Phase 6 — RAG
+ollama>=0.2.0
+# Ollama must be installed separately: https://ollama.ai
+
+# Utilities
+pandas>=2.2.0
+jupyter>=1.0.0
+tqdm>=4.66.0

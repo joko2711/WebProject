@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+.venv/
+env/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Data (large files — use data/samples/ for small examples)
+data/crawler_output.jsonl
+data/extracted_knowledge.csv
+data/extracted_relations.csv
+kg_artifacts/expanded.nt
+
+# KGE datasets (large)
+kge_data/
+
+# Models
+*.pt
+*.pkl
+*.bin
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Course PDFs (local only)
+*.pdf
+!reports/final_report.pdf
+
+# Claude settings
+.claude/
+
+# Reports / PDFs (keep only final_report)
+reports/*.pdf
+!reports/final_report.pdf

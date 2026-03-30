@@ -1,0 +1,105 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wko: <https://watch-kg.org/ontology/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://watch-kg.org/ontology> a owl:Ontology ;
+    rdfs:label "Luxury Watch Market Ontology" ;
+    rdfs:comment "Ontology for the financial and corporate knowledge of the luxury watch industry." .
+
+wko:ceoOf a owl:ObjectProperty ;
+    rdfs:label "ceoOf" ;
+    rdfs:comment "Person is CEO of an organization" ;
+    rdfs:domain wko:Person ;
+    rdfs:range wko:Organization .
+
+wko:description a owl:DatatypeProperty ;
+    rdfs:label "description" ;
+    rdfs:comment "Short description" ;
+    rdfs:domain owl:Thing ;
+    rdfs:range xsd:string .
+
+wko:employees a owl:DatatypeProperty ;
+    rdfs:label "employees" ;
+    rdfs:comment "Number of employees" ;
+    rdfs:domain wko:Organization ;
+    rdfs:range xsd:integer .
+
+wko:foundedYear a owl:DatatypeProperty ;
+    rdfs:label "foundedYear" ;
+    rdfs:comment "Year the organization was founded" ;
+    rdfs:domain wko:Organization ;
+    rdfs:range xsd:gYear .
+
+wko:founderOf a owl:ObjectProperty ;
+    rdfs:label "founderOf" ;
+    rdfs:comment "Person founded an organization" ;
+    rdfs:domain wko:Person ;
+    rdfs:range wko:Organization .
+
+wko:headquarteredIn a owl:ObjectProperty ;
+    rdfs:label "headquarteredIn" ;
+    rdfs:comment "Organization's headquarters country" ;
+    rdfs:domain wko:Organization ;
+    rdfs:range wko:Country .
+
+wko:marketShare a owl:DatatypeProperty ;
+    rdfs:label "marketShare" ;
+    rdfs:comment "Market share percentage" ;
+    rdfs:domain wko:Organization ;
+    rdfs:range xsd:float .
+
+wko:owns a owl:ObjectProperty ;
+    rdfs:label "owns" ;
+    rdfs:comment "A group owns a brand" ;
+    rdfs:domain wko:WatchGroup ;
+    rdfs:range wko:WatchBrand .
+
+wko:produces a owl:ObjectProperty ;
+    rdfs:label "produces" ;
+    rdfs:comment "Brand produces a watch model" ;
+    rdfs:domain wko:WatchBrand ;
+    rdfs:range wko:WatchModel .
+
+wko:reportedIn a owl:ObjectProperty ;
+    rdfs:label "reportedIn" ;
+    rdfs:comment "Report belongs to organization" ;
+    rdfs:domain wko:FinancialReport ;
+    rdfs:range wko:Organization .
+
+wko:revenue a owl:DatatypeProperty ;
+    rdfs:label "revenue" ;
+    rdfs:comment "Revenue figure as reported" ;
+    rdfs:domain wko:Organization ;
+    rdfs:range xsd:string .
+
+wko:Country a owl:Class ;
+    rdfs:label "Country" ;
+    rdfs:comment "A sovereign state or territory" .
+
+wko:FinancialReport a owl:Class ;
+    rdfs:label "FinancialReport" ;
+    rdfs:comment "A financial disclosure (revenue, profit figures)" .
+
+wko:WatchGroup a owl:Class ;
+    rdfs:label "WatchGroup" ;
+    rdfs:comment "A luxury conglomerate owning multiple watch brands (e.g. Richemont, Swatch Group)" ;
+    rdfs:subClassOf wko:Organization .
+
+wko:WatchModel a owl:Class ;
+    rdfs:label "WatchModel" ;
+    rdfs:comment "A specific watch model or product line" .
+
+wko:Person a owl:Class ;
+    rdfs:label "Person" ;
+    rdfs:comment "A human individual (founder, CEO, etc.)" .
+
+wko:WatchBrand a owl:Class ;
+    rdfs:label "WatchBrand" ;
+    rdfs:comment "An individual watch brand (e.g. Rolex, Patek Philippe)" ;
+    rdfs:subClassOf wko:Organization .
+
+wko:Organization a owl:Class ;
+    rdfs:label "Organization" ;
+    rdfs:comment "A company or institution" .
+

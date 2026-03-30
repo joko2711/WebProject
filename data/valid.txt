@@ -1,0 +1,11 @@
+https://watch-kg.org/entity/Swatch_Group	https://watch-kg.org/ontology/owns	https://watch-kg.org/entity/Longines
+https://watch-kg.org/entity/Omega	https://watch-kg.org/ontology/release	https://watch-kg.org/entity/Marine
+https://watch-kg.org/entity/LVMH	https://watch-kg.org/ontology/owns	https://watch-kg.org/entity/TAG_Heuer
+https://watch-kg.org/entity/LVMH	https://watch-kg.org/ontology/owns	https://watch-kg.org/entity/Les_Echos_Le_Parisien_Group
+https://watch-kg.org/entity/Pedemonte_Group	https://watch-kg.org/ontology/headquarteredIn	https://watch-kg.org/entity/Italy
+https://watch-kg.org/entity/Richemont	https://watch-kg.org/ontology/owns	https://watch-kg.org/entity/IWC_Schaffhausen
+https://watch-kg.org/entity/Audemars_Piguet	https://watch-kg.org/ontology/headquarteredIn	https://watch-kg.org/entity/Switzerland
+https://watch-kg.org/entity/Zenith	https://watch-kg.org/ontology/headquarteredIn	https://watch-kg.org/entity/France
+https://watch-kg.org/entity/UNESCO	https://watch-kg.org/ontology/launch	https://watch-kg.org/entity/LVMH_Project
+https://watch-kg.org/entity/Heuer	https://watch-kg.org/ontology/announce	https://watch-kg.org/entity/the_Mikrotimer_Flying_1000
+https://watch-kg.org/entity/Jaeger_LeCoultre	https://watch-kg.org/ontology/headquarteredIn	https://watch-kg.org/entity/Germany

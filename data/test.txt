@@ -1,0 +1,12 @@
+https://watch-kg.org/entity/LVMH	https://watch-kg.org/ontology/owns	https://watch-kg.org/entity/Swiza
+https://watch-kg.org/entity/Bulgari	https://watch-kg.org/ontology/headquarteredIn	https://watch-kg.org/entity/Italy
+https://watch-kg.org/entity/TAG_Group__Holdings__S_A	https://watch-kg.org/ontology/owns	https://watch-kg.org/entity/Heuer
+https://watch-kg.org/entity/Audemars_Piguet	https://watch-kg.org/ontology/headquarteredIn	https://watch-kg.org/entity/Azerbaijan
+https://watch-kg.org/entity/LVMH	https://watch-kg.org/ontology/owns	https://watch-kg.org/entity/Bulgari
+https://watch-kg.org/entity/Breitling_SA	https://watch-kg.org/ontology/headquarteredIn	https://watch-kg.org/entity/Germany
+https://watch-kg.org/entity/UNESCO	https://watch-kg.org/ontology/launch	https://watch-kg.org/entity/UNESCO
+https://watch-kg.org/entity/Bernard_Arnault	https://watch-kg.org/ontology/ceoOf	https://watch-kg.org/entity/LVMH
+https://watch-kg.org/entity/Hublot	https://watch-kg.org/ontology/headquarteredIn	https://watch-kg.org/entity/Italy
+https://watch-kg.org/entity/LVMH	https://watch-kg.org/ontology/hold	https://watch-kg.org/entity/66
+https://watch-kg.org/entity/Vhernier	https://watch-kg.org/ontology/headquarteredIn	https://watch-kg.org/entity/Germany
+https://watch-kg.org/entity/LVMH	https://watch-kg.org/ontology/headquarteredIn	https://watch-kg.org/entity/Italy

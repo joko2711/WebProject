@@ -1,0 +1,91 @@
+@prefix ns1: <https://watch-kg.org/ontology/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix schema: <https://schema.org/> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+@prefix wke: <https://watch-kg.org/entity/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+wke:Audemars_Piguet owl:sameAs wd:Q507474 ;
+    ns1:alignmentConfidence "1.0"^^xsd:float .
+
+wke:Bernard_Arnault owl:sameAs wd:Q180542 ;
+    ns1:alignmentConfidence "1.0"^^xsd:float .
+
+wke:Breitling_SA owl:sameAs wd:Q697428 ;
+    ns1:alignmentConfidence "1.0"^^xsd:float .
+
+wke:Cartier owl:sameAs wd:Q193447 ;
+    ns1:alignmentConfidence "1.0"^^xsd:float .
+
+wke:France owl:sameAs wd:Q142 ;
+    ns1:alignmentConfidence "1.0"^^xsd:float .
+
+wke:Germany owl:sameAs wd:Q183 ;
+    ns1:alignmentConfidence "1.0"^^xsd:float .
+
+wke:IWC_Schaffhausen owl:sameAs wd:Q507547 ;
+    ns1:alignmentConfidence "1.0"^^xsd:float .
+
+wke:Jaeger_LeCoultre owl:sameAs wd:Q709082 ;
+    ns1:alignmentConfidence "1.0"^^xsd:float .
+
+wke:Jean_Frederic_Dufour owl:sameAs wd:Q117344903 ;
+    ns1:alignmentConfidence "1.0"^^xsd:float .
+
+wke:Johann_Rupert owl:sameAs wd:Q354640 ;
+    ns1:alignmentConfidence "1.0"^^xsd:float .
+
+wke:LVMH owl:sameAs wd:Q117178 ;
+    ns1:alignmentConfidence "1.0"^^xsd:float .
+
+wke:Nicolas_Hayek owl:sameAs wd:Q78390 ;
+    ns1:alignmentConfidence "1.0"^^xsd:float .
+
+wke:Omega_SA owl:sameAs wd:Q192185 ;
+    ns1:alignmentConfidence "1.0"^^xsd:float .
+
+wke:Patek_Philippe owl:sameAs wd:Q219661 ;
+    ns1:alignmentConfidence "1.0"^^xsd:float .
+
+wke:Richemont owl:sameAs wd:Q1780621 ;
+    ns1:alignmentConfidence "1.0"^^xsd:float .
+
+wke:Rolex owl:sameAs wd:Q44371 ;
+    ns1:alignmentConfidence "1.0"^^xsd:float .
+
+wke:Swatch_Group owl:sameAs wd:Q206702 ;
+    ns1:alignmentConfidence "1.0"^^xsd:float .
+
+wke:Switzerland owl:sameAs wd:Q39 ;
+    ns1:alignmentConfidence "1.0"^^xsd:float .
+
+wke:TAG_Heuer owl:sameAs wd:Q318422 ;
+    ns1:alignmentConfidence "1.0"^^xsd:float .
+
+wke:USA owl:sameAs wd:Q30 ;
+    ns1:alignmentConfidence "1.0"^^xsd:float .
+
+ns1:ceoOf owl:equivalentProperty schema:member ;
+    ns1:alignmentConfidence "0.7"^^xsd:float .
+
+ns1:employees owl:equivalentProperty schema:numberOfEmployees ;
+    ns1:alignmentConfidence "1.0"^^xsd:float .
+
+ns1:foundedYear owl:equivalentProperty schema:foundingDate ;
+    ns1:alignmentConfidence "1.0"^^xsd:float .
+
+ns1:founderOf owl:equivalentProperty schema:founder ;
+    ns1:alignmentConfidence "1.0"^^xsd:float .
+
+ns1:headquarteredIn owl:equivalentProperty schema:location ;
+    ns1:alignmentConfidence "0.9"^^xsd:float .
+
+ns1:owns owl:equivalentProperty schema:owns ;
+    ns1:alignmentConfidence "1.0"^^xsd:float .
+
+ns1:produces owl:equivalentProperty schema:makesOffer ;
+    ns1:alignmentConfidence "0.8"^^xsd:float .
+
+ns1:revenue owl:equivalentProperty schema:revenue ;
+    ns1:alignmentConfidence "1.0"^^xsd:float .
+

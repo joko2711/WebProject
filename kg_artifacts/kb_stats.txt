@@ -1,0 +1,16 @@
+=== Knowledge Base Statistics ===
+Total triples       : 4,569
+Distinct subjects   : 1,749
+Distinct predicates : 39
+Distinct objects    : 1,297
+
+Entity counts by class:
+  Organization                   520
+  Person                         414
+  Country                        112
+  WatchModel                     83
+  WatchBrand                     15
+  WatchGroup                     3
+
+Alignment           : 20 owl:sameAs links to Wikidata
+Wikidata expansion  : 9 triples added

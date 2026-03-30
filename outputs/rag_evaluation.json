@@ -1,0 +1,180 @@
+[
+  {
+    "id": "Q1",
+    "question": "Which watch brands does Richemont own?",
+    "base_success": false,
+    "base_rows": 0,
+    "base_attempts": 2,
+    "base_sparql": "SELECT ?brand WHERE { ?brand a <http://schema.org/Brand> . FILTER(CONTAINS(str(?brand), \"Richemont\")) }",
+    "base_results": [],
+    "rag_success": true,
+    "rag_rows": 5,
+    "rag_attempts": 1,
+    "rag_sparql": "PREFIX wko: <https://watch-kg.org/ontology/>\nPREFIX wke: <https://watch-kg.org/entity/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT ?b WHERE { wke:Richemont wko:owns ?b. }",
+    "rag_results": [
+      "IWC Schaffhausen",
+      "Jaeger LeCoultre",
+      "Vhernier",
+      "Cartier",
+      "Audemars Piguet"
+    ],
+    "rag_history": [
+      {
+        "attempt": 1,
+        "status": "OK (5 rows)",
+        "sparql": "SELECT ?b WHERE{wke:Richemont wko:owns ?b}"
+      }
+    ]
+  },
+  {
+    "id": "Q2",
+    "question": "What year was Omega SA founded?",
+    "base_success": false,
+    "base_rows": 0,
+    "base_attempts": 2,
+    "base_sparql": "SELECT ?year WHERE { <http://dbpedia.org/resource/Omega_SA> <http://dbpedia.org/ontology/foundingYear> ?year }",
+    "base_results": [],
+    "rag_success": true,
+    "rag_rows": 1,
+    "rag_attempts": 1,
+    "rag_sparql": "PREFIX wko: <https://watch-kg.org/ontology/>\nPREFIX wke: <https://watch-kg.org/entity/>\nSELECT ?year WHERE { wke:Omega_SA wko:foundedYear ?year }",
+    "rag_results": [
+      "1848"
+    ],
+    "rag_history": [
+      {
+        "attempt": 1,
+        "status": "OK (1 rows)",
+        "sparql": "SELECT ?year WHERE{wke:Omega_SA wko:foundedYear ?year}"
+      }
+    ]
+  },
+  {
+    "id": "Q3",
+    "question": "Who founded the Swatch Group?",
+    "base_success": false,
+    "base_rows": 0,
+    "base_attempts": 2,
+    "base_sparql": "SELECT ?founder WHERE { ?org a <http://schema.org/Organization> . ?org <http://schema.org/name> \"Swatch Group\" . ?org <http://schema.org/founder> ?founder }",
+    "base_results": [],
+    "rag_success": true,
+    "rag_rows": 1,
+    "rag_attempts": 2,
+    "rag_sparql": "PREFIX wko: <https://watch-kg.org/ontology/>\nPREFIX wke: <https://watch-kg.org/entity/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT ?pLabel WHERE { ?p wko:founderOf wke:Swatch_Group ; rdfs:label ?pLabel }",
+    "rag_results": [
+      "Nicolas Hayek"
+    ],
+    "rag_history": [
+      {
+        "attempt": 1,
+        "status": "EMPTY",
+        "sparql": "SELECT ?p WHERE{?p wko:founderOf wke:SwatchGroup}"
+      },
+      {
+        "attempt": 2,
+        "status": "OK (1 rows)",
+        "sparql": "SELECT ?pLabel WHERE{?p wko:founderOf wke:Swatch_Group;rdfs:label ?pLabel}"
+      }
+    ]
+  },
+  {
+    "id": "Q4",
+    "question": "Which brands are headquartered in Switzerland?",
+    "base_success": false,
+    "base_rows": 0,
+    "base_attempts": 2,
+    "base_sparql": "SELECT ?brand WHERE { ?brand <http://schema.org/addressCountry> \"Switzerland\" }",
+    "base_results": [],
+    "rag_success": true,
+    "rag_rows": 12,
+    "rag_attempts": 1,
+    "rag_sparql": "PREFIX wko: <https://watch-kg.org/ontology/>\nPREFIX wke: <https://watch-kg.org/entity/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT ?label WHERE { ?b a wko:WatchBrand ; wko:headquarteredIn wke:Switzerland ; rdfs:label ?label }",
+    "rag_results": [
+      "Audemars Piguet",
+      "Tissot",
+      "Cartier",
+      "Breguet",
+      "Patek Philippe"
+    ],
+    "rag_history": [
+      {
+        "attempt": 1,
+        "status": "OK (8 rows)",
+        "sparql": "SELECT ?label WHERE{?b a wko:WatchBrand;wko:headquarteredIn wke:Switzerland;rdfs:label ?label}"
+      }
+    ]
+  },
+  {
+    "id": "Q5",
+    "question": "What is the revenue of Rolex?",
+    "base_success": false,
+    "base_rows": 0,
+    "base_attempts": 2,
+    "base_sparql": "SELECT ?revenue WHERE { <http://dbpedia.org/resource/Rolex> <http://dbpedia.org/ontology/revenue> ?revenue }",
+    "base_results": [],
+    "rag_success": true,
+    "rag_rows": 1,
+    "rag_attempts": 1,
+    "rag_sparql": "PREFIX wko: <https://watch-kg.org/ontology/>\nPREFIX wke: <https://watch-kg.org/entity/>\nSELECT ?rev WHERE { wke:Rolex wko:revenue ?rev }",
+    "rag_results": [
+      "CHF 9.0B"
+    ],
+    "rag_history": [
+      {
+        "attempt": 1,
+        "status": "OK (1 rows)",
+        "sparql": "SELECT ?rev WHERE{wke:Rolex wko:revenue ?rev}"
+      }
+    ]
+  },
+  {
+    "id": "Q6",
+    "question": "List all watch groups and the brands they own.",
+    "base_success": false,
+    "base_rows": 0,
+    "base_attempts": 2,
+    "base_sparql": "SELECT ?group ?brand WHERE { ?group a <http://schema.org/Corporation> ; <http://schema.org/owns> ?brand }",
+    "base_results": [],
+    "rag_success": true,
+    "rag_rows": 16,
+    "rag_attempts": 1,
+    "rag_sparql": "PREFIX wko: <https://watch-kg.org/ontology/>\nPREFIX wke: <https://watch-kg.org/entity/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT ?gLabel ?bLabel WHERE { ?g a wko:WatchGroup ; rdfs:label ?gLabel ; wko:owns ?b . ?b rdfs:label ?bLabel }",
+    "rag_results": [
+      "Richemont | IWC Schaffhausen",
+      "Richemont | Jaeger-LeCoultre",
+      "Richemont | Vhernier",
+      "Richemont | Cartier",
+      "Richemont | Audemars Piguet"
+    ],
+    "rag_history": [
+      {
+        "attempt": 1,
+        "status": "OK (13 rows)",
+        "sparql": "SELECT ?gLabel ?bLabel WHERE{?g a wko:WatchGroup;rdfs:label ?gLabel;wko:owns ?b.?b rdfs:label ?bLabel}"
+      }
+    ]
+  },
+  {
+    "id": "Q7",
+    "question": "How many employees does LVMH have?",
+    "base_success": false,
+    "base_rows": 0,
+    "base_attempts": 2,
+    "base_sparql": "SELECT ?employees WHERE { <http://dbpedia.org/resource/LVMH> <http://dbpedia.org/ontology/numberOfEmployees> ?employees }",
+    "base_results": [],
+    "rag_success": true,
+    "rag_rows": 1,
+    "rag_attempts": 1,
+    "rag_sparql": "PREFIX wko: <https://watch-kg.org/ontology/>\nPREFIX wke: <https://watch-kg.org/entity/>\nSELECT ?emp WHERE { wke:LVMH wko:employees ?emp }",
+    "rag_results": [
+      "213000"
+    ],
+    "rag_history": [
+      {
+        "attempt": 1,
+        "status": "OK (1 rows)",
+        "sparql": "SELECT ?emp WHERE{wke:LVMH wko:employees ?emp}"
+      }
+    ]
+  }
+]
